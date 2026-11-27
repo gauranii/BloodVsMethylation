@@ -1,6 +1,17 @@
 # BloodVsMethylation
 
+[![CI](https://github.com/gauranii/BloodVsMethylation/actions/workflows/ci.yml/badge.svg)](https://github.com/gauranii/BloodVsMethylation/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A replication, in a second national sample, of one finding in ["Testing Black-White Disparities in Biological Aging Among Older Adults in the United States: Analysis of DNA-Methylation and Blood-Chemistry Methods"](https://doi.org/10.1093/aje/kwab281) (Graf et al., *American Journal of Epidemiology*, 2022), followed by an attempt to explain it.
+
+One command downloads the public NHANES and linked mortality files and reruns every script (needs [Nix](https://nixos.org) with flakes; see [Running it](#running-it)):
+
+```
+nix run
+```
+
+To cite this repository, use `CITATION.cff` (on GitHub: "Cite this repository"); to cite the findings, cite the paper above. The code is under the MIT License.
 
 The finding: in the same people, two versions of Levine's PhenoAge disagree about race. The blood-chemistry version, built from nine routine lab values, says Black participants are about 2.8 years further ahead of their chronological age than White participants. The epigenetic version, built from DNA methylation and trained toward the same target, finds essentially no gap. Graf et al. report both numbers in their supplement (Web Tables 1 and 9) but never compare them.
 
