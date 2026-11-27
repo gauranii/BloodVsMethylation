@@ -1,5 +1,7 @@
 # BloodVsMethylation
 
+**Is the racial gap in biological aging real, or does it depend on how aging is measured?**
+
 [![CI](https://github.com/gauranii/BloodVsMethylation/actions/workflows/ci.yml/badge.svg)](https://github.com/gauranii/BloodVsMethylation/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
